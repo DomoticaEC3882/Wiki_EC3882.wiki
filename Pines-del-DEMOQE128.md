@@ -1,0 +1,3 @@
+Para procesar las diferentes señales ya acondicionadas, y también poder controlar los dispositivos del hogar (iluminación y ventilación), se usaron los siguientes pines del DEMOQE128, donde se especifican la ubicación de las entradas de las señales de los sensores (pines 13, 14, 16 y 22) el PWM del microcontrolador para hacer funcionar el Trigger del Ultrasonido (pin 33) y los pines de salida para los actuadores (pines 11 y 24)
+
+![](https://github.com/DomoticaEC3882/Wiki_EC3882/blob/master/Imagenes_Wiki/Pines_DEMOQE128.png)
